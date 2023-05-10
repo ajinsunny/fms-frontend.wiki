@@ -117,5 +117,22 @@ The first chart in the EV Usage component, which displays usage data for the pas
 
 The second chart displays daily, weekly, or monthly usage data based on the user's selection. These charts help users visualize and analyze the vehicle's usage patterns, identify trends, and make informed decisions about vehicle management.
 
+### **EV System Health**
 
+![](https://github.com/ajinsunny/fms-frontend/blob/component/ev-usage/docimages/evsystemhealth.png)
 
+### **Maintenance Behavior**
+
+![](https://github.com/ajinsunny/fms-frontend/blob/component/ev-usage/docimages/maintainencebehavior.png)
+
+### **Route Optimization**
+
+https://github.com/ajinsunny/fms-frontend/blob/component/ev-usage/docimages/routeoptimization.png
+
+### **Fleet Feed**
+
+![](https://github.com/ajinsunny/fms-frontend/blob/component/ev-usage/docimages/fleetfeed.png)
+
+### **Operations Comms**
+
+![](https://github.com/ajinsunny/fms-frontend/blob/component/ev-usage/docimages/opcomms.png)
