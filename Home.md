@@ -48,7 +48,7 @@ The Fleet Management System Dashboard has been meticulously crafted, taking into
 
 The Dashboard was carefully designed to consider users' perspectives on essential and vital information to learn about online fleets.
 
-
+![](https://github.com/ajinsunny/fms-frontend/blob/component/ev-usage/docimages/dashboarddocpic.png)
 
 After conducting a thorough survey among software professionals, six key areas of interest were identified to be integrated into the Fleet Management System Dashboard. These areas were carefully selected based on their relevance, importance, and the value they bring to the users in managing and monitoring their fleets. The chosen areas encompass a comprehensive range of functionalities that cater to various aspects of fleet management, from vehicle health monitoring to route optimization and communication.
 
@@ -72,7 +72,7 @@ The Detailed System Design for the Fleet Management System (FMS) serves as a com
 
 ### **EV Usage**
 
-[Image]
+![](https://github.com/ajinsunny/fms-frontend/blob/component/ev-usage/docimages/evusagedoc.png)
 
 The EV Usage component is a visualization component for displaying electric vehicle (EV) usage statistics. It presents information such as the estimated range, time until recharge, ping time, and charge error messages for a selected vehicle. The component renders two charts using the D3.js library, one showing usage data from the past 5 hours and another displaying daily, weekly, or monthly usage data based on user selection. Users can select a specific vehicle from a dropdown menu, and the component also features vehicle and network status indicators.
 
@@ -80,19 +80,19 @@ The EV Usage component can be broken down into several key sections that contrib
 
 **Vehicle Selection Dropdown:**
 
-[Image]
+![](https://github.com/ajinsunny/fms-frontend/blob/component/ev-usage/docimages/vehicledropdown.png)
 
 This is a user interface element that allows users to choose a specific vehicle from a list of available vehicles. When a vehicle is selected, the data displayed in the charts and other visualizations will update accordingly to reflect the selected vehicle's usage statistics.
 
 **Vehicle Status Indicator:**
 
-[Image]
+![](https://github.com/ajinsunny/fms-frontend/blob/component/ev-usage/docimages/statusindicator.png)
 
 This is a visual element that shows the current status of the selected vehicle. It may use icons, colors, or text to indicate whether the vehicle is online, offline, charging, or in use. This helps users quickly assess the vehicle's condition at a glance.
 
 **Estimated Range, Time Until Recharge and Network Status:**
 
-[Image]
+![](https://github.com/ajinsunny/fms-frontend/blob/component/ev-usage/docimages/eta.png)
 
 These are numerical values displayed to inform users about the selected vehicle's current estimated range (how far it can travel on its current charge) and the time remaining until the vehicle needs to be recharged. This information helps users plan for charging and efficiently manage the vehicle's usage.
 
@@ -106,14 +106,14 @@ If any issues or errors are related to charging the selected vehicle, this secti
 
 The component includes two charts created using the D3.js library. The first chart shows usage data for the past 5 hours, providing a detailed view of the vehicle's recent activity.
 
-[Image]
+![](https://github.com/ajinsunny/fms-frontend/blob/component/ev-usage/docimages/usage.png)
 
 The first chart in the EV Usage component, which displays usage data for the past 5 hours, can be enhanced with visual cues to better represent the charging and discharging states of the vehicle. Here's a description of the modified chart:
 
 1.  Charging State (Green Color): When the chart detects two consecutive data points with a positive slope (i.e., the battery charge increases), it can indicate the charging state by connecting them with a green-colored line. This visual cue helps users easily identify periods when the vehicle was charging and observe the rate at which the battery charge increased during those periods.
 2.  Discharging State (Blue Color): Similarly, when the chart detects two consecutive data points with a negative slope (i.e., the battery charge is decreasing), it can represent the discharging state by connecting these points with a blue-colored line. This visual cue allows users to quickly identify periods when the vehicle was in use or losing charge for any other reason and observe the rate of battery depletion during those times.
 
-[Image]
+![](https://github.com/ajinsunny/fms-frontend/blob/component/ev-usage/docimages/usagetrend.png)
 
 The second chart displays daily, weekly, or monthly usage data based on the user's selection. These charts help users visualize and analyze the vehicle's usage patterns, identify trends, and make informed decisions about vehicle management.
 
